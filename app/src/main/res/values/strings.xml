@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Baitap01</string>
+    <string name="user_name">Nguyễn Thị Thanh Nguyên</string>
+    <string name="user_id">ID: 23162067</string>
+    <string name="user_major">Major: Information Security</string>
+    <string name="hint_array_input">Enter text string</string>
+    <string name="hint_string_input">Enter text string</string>
+    <string name="button_text">Output</string>
+</resources>
